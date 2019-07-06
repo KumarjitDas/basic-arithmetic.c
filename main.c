@@ -3,8 +3,15 @@
 int
 main()
 {
-    int a = 69, b = 42;
+    int a, b;
 
+    printf("Enter two numbers\n");
+    printf("Enter 'a': ");
+    scanf("%d", &a);
+    printf("Enter 'b': ");
+    scanf("%d", &b);
+
+    printf("Basic arithmetic operations:\n");
     printf("%d + %d = %d,\n", a, b, a + b);
     printf("%d - %d = %d,\n", a, b, a - b);
     printf("%d * %d = %d,\n", a, b, a * b);
